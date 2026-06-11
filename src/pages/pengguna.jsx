@@ -1,13 +1,11 @@
-import { Box, Button, Dialog, Heading, Portal, Table, Text } from "@chakra-ui/react";
-import { useEffect, useState } from "react";
+import { Box, Button, Dialog, Heading, Menu, Portal, Table, Text } from "@chakra-ui/react";
+import React, { useEffect, useState } from "react";
 import axios from "axios";
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { Toaster } from "../components/ui/toaster";
 import { TampilPesan } from "../components/ui/services";
 
 const Pengguna = () => {
-    const navigate = useNavigate();
-
     const [user, setUser] = useState([]);
 
     const selectPengguna = async () => {
@@ -54,7 +52,7 @@ const Pengguna = () => {
                     Tambah Pengguna
                 </Button>
             </Box>
-            <Table.Root>
+            <Table.Root interactive>
                 <Table.Header>
                     <Table.Row>
                         <Table.ColumnHeader>No</Table.ColumnHeader>

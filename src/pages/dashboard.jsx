@@ -1,7 +1,7 @@
 import { Box, Button, Text } from "@chakra-ui/react";
 import MyDrawer from "./drawer";
 import { BiLogOut } from "react-icons/bi";
-import { Navigate, Outlet, useNavigate } from "react-router-dom";
+import { Outlet, useNavigate } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { useColorMode } from "../components/ui/color-mode";
 import { CiSun } from "react-icons/ci";

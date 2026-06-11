@@ -13,8 +13,7 @@ const PenggunaUpdate = () => {
     const [nama, setNama] = useState("");
 
     const { id } = useParams();
-    console.log(id)
-
+    
     const selectSatuPengguna = async () => {
         const url = `http://localhost/inventarisweb/satupenggunaread.php?id=${id}`;
 
@@ -69,7 +68,7 @@ const PenggunaUpdate = () => {
                 >
                     <CardHeader>
                         <CardTitle>
-                            <Text>Form Tambah Pengguna</Text>
+                            <Text>Form Ubah Pengguna</Text>
                         </CardTitle>
                     </CardHeader>
                     <CardBody gapY="10px">
